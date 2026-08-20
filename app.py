@@ -17,7 +17,7 @@ MODEL_PATH = "whale_conversion_model.pkl"
 @st.cache_resource
 def load_model():
     """Load the trained scikit-learn Pipeline (preprocessing + model)."""
-    return joblib.load(MODEL_PATH)
+    return joblib.load("models/whale_prediction_model.pkl")
 
 
 # --------------------------------------------------------------------------
